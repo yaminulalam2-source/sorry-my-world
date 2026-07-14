@@ -1,0 +1,39 @@
+
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I'm Sorry ❤️</title>
+<style>
+body{margin:0;font-family:Georgia,serif;background:linear-gradient(#111,#2b1d2a);color:#fff;overflow:hidden}
+#bg:before{content:"❤ ❤ ❤ ❤ ❤";position:fixed;inset:0;opacity:.08;font-size:8vw;display:flex;align-items:center;justify-content:center}
+.wrap{height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:30px;text-align:center}
+.card{max-width:850px;background:rgba(255,255,255,.08);backdrop-filter:blur(12px);padding:35px;border-radius:22px;box-shadow:0 0 30px rgba(255,255,255,.08)}
+h1{font-size:3em;margin:.2em}.text{font-size:1.5em;min-height:140px;line-height:1.7}
+button{padding:14px 28px;border:0;border-radius:999px;background:#ff6b9a;color:#fff;font-size:1rem;cursor:pointer}
+</style></head><body id="bg">
+<div class="wrap"><div class="card">
+<h1>For You ❤️</h1><div id="t" class="text"></div><button onclick="next()">Continue</button>
+</div></div>
+<script>
+const msgs=[
+"Every heartbeat reminds me of you... 💓",
+"This isn't just a website. It's my heart speaking.",
+"Tumi amar pakhi na...? 🥺",
+"Tahole amake maf kore dao jaan... please. 😭",
+"Ar rag dekhaiyo na... tomar rag dekhe amar onek koshto hoy.",
+"Ami ki tomar na...? 😔",
+"Jodi vul kore thaki... ami shotti khub sorry.",
+"I'M SO SORRY. ❤️‍🩹",
+"I know this stupid boy hurts you again and again...",
+"But he never... ever... faked his feelings.",
+"He loves you more than anything in this world. ❤️",
+"I'm scared of losing you.",
+"You're the best thing that has ever happened in my entire life. ✨",
+"Please don't leave me. Give me one more chance.",
+"I'll try every day to become better for you.",
+"I choose you. Again. Every day. Forever. ❤️",
+"Can you forgive me...? 🥹"
+];
+let i=0;
+function type(s){let e=document.getElementById('t');e.innerHTML='';let j=0;let id=setInterval(()=>{e.innerHTML+=s[j++]||'';if(j>s.length)clearInterval(id)},28)}
+function next(){if(i<msgs.length){type(msgs[i++]);}else{document.querySelector('.card').innerHTML='<h1>❤️ Thank You ❤️</h1><p style="font-size:1.4em">If you forgive me, I promise to protect your heart better than before.<br><br>I love you. Always.</p>'}}
+next();
+</script></body></html>
